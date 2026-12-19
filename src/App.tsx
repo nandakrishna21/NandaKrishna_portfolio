@@ -97,11 +97,12 @@ export default function App() {
         <section className="hero" id="top">
           <div className="container hero-layout">
             <div className="hero-main">
+              <p className="hero-eyebrow mono">/ portfolio 2026</p>
               <p className="hero-label">
                 <span className="avail-dot" aria-hidden="true" />
                 {profile.availability}
               </p>
-              <h1 className="hero-name">{profile.name}</h1>
+              <h1 className="hero-name"><span className="name-accent">{profile.name}</span></h1>
               <p className="hero-title">{profile.title}</p>
               <p className="hero-meta"><MapPin size={14} /><span>{profile.location}</span></p>
               <div className="hero-summary">
@@ -128,7 +129,10 @@ export default function App() {
               <div className="hero-photo-frame" tabIndex={0} aria-label="Photo: hover to see greeting">
                 <img src={profile.photo} alt={`${profile.name} portrait`} className="hero-photo" width="640" height="800" loading="eager" decoding="async" />
                 <div className="photo-overlay" aria-hidden="true">
-                  <span className="photo-overlay-text">Glad to meet you</span>
+                  <span className="photo-overlay-text">
+                    <span className="photo-overlay-hi">Hi, I&apos;m Nanda Krishna</span>
+                    <span className="photo-overlay-sub">Glad to meet you.</span>
+                  </span>
                 </div>
               </div>
               <div className="hero-spec" aria-label="Quick profile">

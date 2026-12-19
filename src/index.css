@@ -16,39 +16,39 @@
 }
 
 :root {
-  --bg: #fafbff;
-  --bg-subtle: #f3f5fb;
-  --bg-muted: #eceff8;
-  --fg: #171923;
-  --fg-muted: #596172;
-  --fg-faint: #6f7a8d;
-  --border: #dde3f0;
-  --border-strong: #c6d2ea;
-  --accent: #5b6dff;
-  --accent-soft: #eef1ff;
-  --accent-2: #0ea5a3;
-  --accent-3: #e86aa8;
-  --gradient: linear-gradient(120deg, #5b6dff 0%, #8b5cf6 45%, #0ea5a3 100%);
-  --gradient-soft: linear-gradient(135deg, rgba(91,109,255,0.12), rgba(139,92,246,0.08), rgba(14,165,163,0.1));
-  --glow: rgba(91, 109, 255, 0.18);
+  --bg: #f7f8fc;
+  --bg-subtle: #ffffff;
+  --bg-muted: #f0f3fa;
+  --fg: #141722;
+  --fg-muted: #5b6475;
+  --fg-faint: #7a8498;
+  --border: #e3e7f2;
+  --border-strong: #cfd7ea;
+  --accent: #4f6df5;
+  --accent-soft: #eef2ff;
+  --accent-2: #0fb5a9;
+  --accent-3: #f08ab8;
+  --gradient: linear-gradient(120deg, #4f6df5 0%, #8a5cf6 42%, #0fb5a9 100%);
+  --gradient-soft: linear-gradient(135deg, rgba(79,109,245,0.1), rgba(138,92,246,0.08), rgba(15,181,169,0.08));
+  --glow: rgba(79, 109, 245, 0.2);
   color-scheme: light;
 }
 html[data-theme="dark"] {
-  --bg: #0f111a;
-  --bg-subtle: #151827;
-  --bg-muted: #1b2033;
-  --fg: #eef1f7;
-  --fg-muted: #a7b0c3;
-  --fg-faint: #8590a6;
-  --border: #272d42;
-  --border-strong: #3a4463;
-  --accent: #8b9aff;
-  --accent-soft: #1d2340;
-  --accent-2: #2dd4bf;
-  --accent-3: #f0a6ca;
-  --gradient: linear-gradient(120deg, #8b9aff 0%, #b08cff 45%, #2dd4bf 100%);
-  --gradient-soft: linear-gradient(135deg, rgba(139,154,255,0.16), rgba(176,140,255,0.1), rgba(45,212,191,0.1));
-  --glow: rgba(139, 154, 255, 0.22);
+  --bg: #0a0d16;
+  --bg-subtle: #121726;
+  --bg-muted: #181e30;
+  --fg: #f2f5fb;
+  --fg-muted: #a8b3c9;
+  --fg-faint: #8692aa;
+  --border: #232a3d;
+  --border-strong: #39445f;
+  --accent: #8ea0ff;
+  --accent-soft: #1a2040;
+  --accent-2: #38d9c6;
+  --accent-3: #f2b0d1;
+  --gradient: linear-gradient(120deg, #8ea0ff 0%, #b794ff 42%, #38d9c6 100%);
+  --gradient-soft: linear-gradient(135deg, rgba(142,160,255,0.14), rgba(183,148,255,0.1), rgba(56,217,198,0.08));
+  --glow: rgba(142, 160, 255, 0.24);
   color-scheme: dark;
 }
 
