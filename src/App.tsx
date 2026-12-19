@@ -122,24 +122,7 @@ export default function App() {
                   </div>
                 ))}
               </div>
-              <div className="terminal" aria-label="Terminal profile">
-                <div className="terminal-bar">
-                  <div className="terminal-dots" aria-hidden="true"><span /><span /><span /></div>
-                  <span className="terminal-title">nanda@portfolio:~</span>
-                  <span className="terminal-pill">zsh</span>
-                </div>
-                <div className="terminal-body">
-                  <div className="t-line"><span className="t-prompt">$</span><span className="t-cmd">whoami</span></div>
-                  <div className="t-out">Nanda Krishna Talari — AI Engineer / Backend &amp; LLM Systems</div>
-                  <div className="t-line"><span className="t-prompt">$</span><span className="t-cmd">cat focus.txt</span></div>
-                  <div className="t-out">RAG pipelines · agentic workflows · FastAPI backends · multi-LLM orchestration</div>
-                  <div className="t-line"><span className="t-prompt">$</span><span className="t-cmd">ls projects/</span></div>
-                  <div className="t-out t-accent">jarvis/&nbsp;&nbsp;careerprep-hub/&nbsp;&nbsp;rag-agent-api/</div>
-                  <div className="t-line"><span className="t-prompt">$</span><span className="t-cmd">echo $STATUS</span></div>
-                  <div className="t-out t-success">open_to_sde_and_ai_engineering_roles</div>
-                  <div className="t-line"><span className="t-prompt">$</span><span className="t-cursor" aria-hidden="true" /></div>
-                </div>
-              </div>
+
             </div>
             <div className="hero-photo-wrap">
               <div className="hero-photo-frame">
