@@ -88,7 +88,43 @@
   padding: 3px;
   box-shadow: 0 18px 50px var(--glow);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
+  position: relative;
+  cursor: pointer;
 }
+.hero-photo-frame:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.photo-overlay {
+  position: absolute;
+  inset: 3px;
+  border-radius: 11px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(to top, rgba(15,17,26,0.78) 0%, rgba(15,17,26,0.08) 55%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+.photo-overlay-text {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(15, 17, 26, 0.45);
+  border: 1px solid rgba(255,255,255,0.22);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transform: translateY(10px);
+  transition: transform 0.25s ease;
+  letter-spacing: 0.01em;
+}
+.hero-photo-frame:hover .photo-overlay,
+.hero-photo-frame:focus-visible .photo-overlay,
+.hero-photo-frame:focus .photo-overlay { opacity: 1; }
+.hero-photo-frame:hover .photo-overlay-text,
+.hero-photo-frame:focus-visible .photo-overlay-text,
+.hero-photo-frame:focus .photo-overlay-text { transform: translateY(0); }
 .hero-photo-frame:hover {
   transform: translateY(-4px) rotate(-0.6deg);
   box-shadow: 0 28px 70px var(--glow);

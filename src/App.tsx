@@ -125,8 +125,11 @@ export default function App() {
 
             </div>
             <div className="hero-photo-wrap">
-              <div className="hero-photo-frame">
+              <div className="hero-photo-frame" tabIndex={0} aria-label="Photo: hover to see greeting">
                 <img src={profile.photo} alt={`${profile.name} portrait`} className="hero-photo" width="640" height="800" loading="eager" decoding="async" />
+                <div className="photo-overlay" aria-hidden="true">
+                  <span className="photo-overlay-text">Glad to meet you</span>
+                </div>
               </div>
               <div className="hero-spec" aria-label="Quick profile">
                 <div className="spec-row"><span className="spec-k">role</span><span className="spec-v">AI / Backend Engineer</span></div>
