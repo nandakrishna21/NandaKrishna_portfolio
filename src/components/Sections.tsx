@@ -296,7 +296,13 @@ export function Contact() {
     e.preventDefault()
     const subject = encodeURIComponent(`Portfolio inquiry from ${form.name || 'Visitor'}`)
     const body = encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`)
-    window.location.href = `mailto:${profile.email}?subject=${subject}&body=${body}`
+    const href = `mailto:${profile.email}?subject=${subject}&body=${body}`
+    const a = document.createElement('a')
+    a.href = href
+    a.rel = 'noopener'
+    document.body.appendChild(a)
+    a.click()
+    document.body.removeChild(a)
     setStatus('ready')
   }
   return (
@@ -337,7 +343,7 @@ export function Contact() {
           </label>
           <div className="form-actions">
             <button type="submit" className="btn btn-primary">Send message <ArrowRight size={14} /></button>
-            <span className="form-note mono">{status === 'ready' ? 'Opened in your mail app.' : 'No backend — opens your email client.'}</span>
+            <span className="form-note mono">{status === 'ready' ? 'Mail draft prepared. If nothing opened, set a default mail app or use “Copy email”.' : 'No backend — opens your email client draft.'}</span>
           </div>
         </form>
       </div>
