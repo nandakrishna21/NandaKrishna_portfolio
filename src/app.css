@@ -115,7 +115,7 @@
 .proof-label { font-size: 12px; color: var(--fg-muted); line-height: 1.5; font-family: var(--font-mono); }
 
 /* PHOTO */
-.hero-photo-wrap { width: 100%; max-width: 400px; justify-self: end; position: relative; }
+.hero-photo-wrap { width: 100%; max-width: 400px; justify-self: end; position: relative; align-self: start; }
 .hero-photo-frame {
   aspect-ratio: 4 / 5; overflow: hidden;
   background: var(--bg-muted);
@@ -124,6 +124,7 @@
   box-shadow: 14px 14px 0 0 color-mix(in srgb, var(--accent) 18%, transparent);
   transition: transform 0.35s cubic-bezier(.2,.8,.2,1), box-shadow 0.35s ease;
   position: relative; cursor: pointer; border-radius: 2px;
+  isolation: isolate;
 }
 .hero-photo-frame::after {
   content: '';
@@ -131,6 +132,7 @@
   border: 1px solid transparent;
   transition: border-color 0.3s ease;
   pointer-events: none;
+  z-index: 3;
 }
 .hero-photo-frame:hover {
   transform: translate(-6px, -6px);
@@ -139,10 +141,12 @@
 .hero-photo-frame:hover::after { border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
 .hero-photo-frame:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .hero-photo {
+  position: absolute; inset: 0;
   width: 100%; height: 100%; object-fit: cover; object-position: center 18%;
   filter: saturate(1.02) contrast(1.02);
   display: block; background: var(--bg-muted);
   transition: transform 0.6s cubic-bezier(.2,.8,.2,1), filter 0.45s ease;
+  z-index: 1;
 }
 .hero-photo-frame:hover .hero-photo { transform: scale(1.04); filter: saturate(1.08) contrast(1.03); }
 .photo-overlay {
@@ -151,6 +155,7 @@
   padding: 28px;
   background: linear-gradient(to top, rgba(10,12,10,0.82) 0%, rgba(10,12,10,0.0) 55%);
   opacity: 0; transition: opacity 0.28s ease; pointer-events: none;
+  z-index: 2;
 }
 .photo-overlay-text {
   display: flex; flex-direction: column; gap: 6px; text-align: left; color: #fff;

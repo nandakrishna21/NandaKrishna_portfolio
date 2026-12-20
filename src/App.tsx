@@ -97,7 +97,6 @@ export default function App() {
         <section className="hero" id="top">
           <div className="container hero-layout">
             <div className="hero-main">
-              <p className="hero-eyebrow mono">/ portfolio 2026</p>
               <p className="hero-label">
                 <span className="avail-dot" aria-hidden="true" />
                 {profile.availability}
